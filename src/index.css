@@ -1,0 +1,435 @@
+@font-face {
+    font-family: 'Gotham'; /* The name you use in your CSS */
+    src: url('fonts/gotham-book.woff2') format('woff2'),
+         url('fonts/gotham-book.woff') format('woff'),
+         url('fonts/gotham-book.ttf') format('truetype');
+    font-weight: normal; /* Adjust as needed for different weights */
+    font-style: normal;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  font-family: 'Gotham', sans-serif;
+  box-sizing: border-box;
+}
+#root{
+  width: 100%;
+}
+.pageOne{
+  height: 817.33px;
+  width: 100%;
+  font-family: 'Gotham', sans-serif;
+  background-color: rgb(225, 225, 67);
+  padding: 50px 70px;
+}
+.navBarContainer{
+  max-height: 85px;
+  padding: 8px 5px 5px 30px;
+  border: 1px solid transparent;
+  display:  flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50px;
+  background-color: white;
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  transition: transform 0.4s ease, opacity 0.3s ease;
+  z-index: 1000;
+}
+.navBarContainer.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+.navBarContainer.hide {
+  opacity: 0;
+  transform: translate(-50%, -40px);
+  pointer-events: none;
+}
+.navBarEle{
+  text-decoration: none;
+  color :black;
+  font-size: 1rem;
+  margin: 12px;
+}
+.navBarEle:hover{
+  cursor: pointer;
+}
+#comName{
+  font-size: 1.8rem;
+  font-weight: 700;
+  display: inline-block;
+  margin: 10px;
+}
+#logIn{
+  margin: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  height: 53px;
+  width: 120px;
+  border-radius: 5px;
+  background-color: rgb(235, 219, 219);
+  padding: 18px 25px;
+  margin-left:480px;
+}
+#logIn:hover{
+  background-color: rgb(191, 191, 191);
+}
+#logIn:active{
+  background-color: rgb(153, 152, 152);
+}
+#signUp{
+  margin: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  height: 53px;
+  width: 130px;
+  border: none;
+  border-radius: 30px;
+  background-color: rgb(9, 8, 8);
+  color: white;
+  padding: 18px 25px;
+}
+#signUp:hover{
+  background-color: rgb(42, 42, 42);
+}
+#signUp:active{
+  background-color: rgb(9, 8, 8);
+}
+.sp:hover{
+  color: rgba(0, 0, 0,.8);
+}
+.container {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+}
+.heroSliderWrapper {
+  top: 80px;
+  width: 480px;
+  height: 480px;
+  border-radius: 40px;
+  overflow: hidden;
+  position: relative;
+}
+.sliderImage {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+.sliderImage.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.bodyContainer{
+  height: 610px;
+  width: 800px;
+  box-sizing: border-box;
+  margin: 5px;
+  color: rgb(5, 83, 5);
+  padding: 130px 0px 50px 0px;
+}
+.bodyContainer p{
+  font-size: 1.2rem;
+  margin-top: 30px;
+}
+#title{
+  font-size: 5rem;
+  font-weight:900;
+  line-height: 1;
+}
+.inputNSea{
+  display: flex;
+  margin: 50px 0 50px 0;
+  align-items: center;
+}
+#inputBox{
+  padding: 22px 45px 22px 10px;
+  border: 1.4px solid rgba(155, 153, 153,.5);
+  font-size: 1rem;
+  border-radius: 10px;
+}
+#inputBox:focus{
+  border: 1px solid rgb(219, 219, 158);
+  box-shadow: 0 0 15px rgb(216,216,68);
+  box-shadow: 0 0 15px rgb(216,216,68);
+}
+#getStartedButton{
+  padding: 20px 35px;
+  margin-left: 10px;
+  border: 2px solid transparent;
+  border-radius: 30px;
+  font-size: 1rem;
+  color: white;
+  font-weight: 700;
+  background-color: rgb(54, 44, 44);
+}
+#getStartedButton:hover{
+  cursor: pointer;
+}
+
+.containerpT{
+  background-color: rgb(59, 59, 241);
+  background: radial-gradient(rgb(105, 105, 249),rgb(53, 53, 252));
+  height: 700px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: right;
+  gap: 50px;
+  padding: 0px;
+}
+.textContainerpT{
+  height: 380px;
+  width: 870px;
+  padding: 15px;
+  margin-right: 25px;
+}
+#titlepT{
+  font-size: 4rem;
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 30px;
+  margin-top: 50px;
+  color: gold;
+}
+#textpT{
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+  color: white;
+  font-weight: 600;
+}
+#buttonpT{
+  padding:20px 70px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: transparent;
+  background-color: gold;
+  border-radius: 30px;
+}
+#buttonpT:hover{
+  cursor: pointer;
+  background-color: rgb(206, 175, 3);
+}
+.containerpTh{
+  background-color: rgb(240, 18, 18);
+  background: radial-gradient(rgb(123, 24, 24),rgb(117, 15, 15));
+  height: 700px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  padding: 5px 5px 5px 40px;
+}
+.textContainerpTh{
+  height: 380px;
+  width: 870px;
+  padding: 15px;
+  margin-right: 25px;
+}
+#titlepTh{
+  font-size: 4rem;
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 30px;
+  margin-top: 50px;
+  color: pink;
+}
+#textpTh{
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+  color: white;
+  font-weight: 600;
+}
+#buttonpTh{
+  padding:20px 70px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: transparent;
+  background-color: pink;
+  border-radius: 30px;
+}
+#buttonpTh:hover{
+  cursor: pointer;
+  background-color: rgb(195, 147, 155);
+}
+.imgContainerTh{
+  height: 580px;
+  width: 750px;
+}
+.imgContainerTh img{
+  width: 100%;
+  height: 100%;
+}
+.containerpF{
+  background-color: peachpuff;
+  background: radial-gradient(rgb(248, 230, 213),rgb(251, 226, 203));
+  height: 700px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: right;
+  padding: 5px;
+}
+.textContainerpF{
+  height: 380px;
+  width: 870px;
+  padding: 15px;
+  margin-right: 25px;
+}
+#titlepF{
+  font-size: 4rem;
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 30px;
+  margin-top: 50px;
+  color: rgb(32, 31, 31);
+}
+#textpF{
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+  color: rgb(0, 0, 0);
+  font-weight: 600;
+}
+#buttonpF{
+  padding:20px 70px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: transparent;
+  background-color: rgb(243, 178, 243);
+  border-radius: 30px;
+}
+#buttonpF:hover{
+  cursor: pointer;
+  background-color: rgb(246, 136, 246);
+}
+.containerpFi{
+  background-color: rgb(240, 18, 18);
+  background: radial-gradient(rgb(123, 24, 24),rgb(117, 15, 15));
+  height: 1500px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  justify-items: center;
+}
+#fiTitle{
+  font-size: 4rem;
+  font-weight: 900;
+  margin-top: 15px;
+  color: rgb(196, 226, 252);
+}
+.pFiItems{
+  border: 1px solid black;
+  height: 100px;
+  width: 1050px;
+  text-align: left;
+  padding-left: 50px;
+  padding-top: 35px;
+  text-align: left;
+  background-color: rgb(80, 9, 9);
+  border: transparent;
+  border-radius: 30px;
+  font-size: 1.5rem;
+  color: rgb(196, 226, 252);
+  font-weight: 700;
+}
+.pFiItems:hover{
+  border: .75px solid black;
+}
+.imgContainerf{
+  width: 550px;
+  height: 550px;
+  margin-top: 20px;
+  margin-right: 50px;
+}
+.imgContainerf img{
+  height: 100%;
+  width: 100%;
+}
+.fiveBody{
+  background-color: rgb(120, 7, 7);
+  padding: 40px 10px;
+}
+.faq {
+  width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+#fiveTitle{
+  font-size: 47px;
+  text-align: center;
+  font-weight: 800;
+  color: rgb(239, 198, 205);
+}
+.faq-item {
+  width: 100%;
+  color: rgb(239, 198, 205);
+  background-color: rgb(77, 2, 2);
+  border-radius: 30px;
+  font-weight: 700;
+  padding: 20px 40px;
+}
+.faq-question {
+  width: 100%;
+  font-size: 30px;
+  padding: 30px 34px;
+  min-height: 120px;
+  background-color: rgb(77, 2, 2);
+  border: none;
+  border-radius: 30px;
+  padding: 22px 28px;
+  font-size: 24px;
+  font-weight: 600;
+  color: rgb(239, 198, 205);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.faq-question::after {
+  content: "+";
+  font-size: 26px;
+  transition: transform 0.3s ease;
+}
+
+.faq-question.active::after {
+  transform: rotate(45deg);
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 1;
+  color: rgb(239, 198, 205);
+  transition:
+    max-height 0.45s ease,
+    opacity 0.3s ease,
+    padding 0.3s ease;
+}
+
+.faq-answer.open {
+  max-height: 500px;
+  opacity: 1;
+  color: rgb(239, 198, 205);
+  background-color: rgb(113, 0, 0);
+}
+
+.faq-item .faq-answer p {
+  color: rgb(239, 198, 205);
+  font-size: 16px;
+  margin: 0;
+  line-height: 1.6;
+}
